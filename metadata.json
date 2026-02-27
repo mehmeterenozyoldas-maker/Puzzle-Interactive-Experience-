@@ -1,0 +1,7 @@
+{
+  "name": "Procedural GeoPuzzle",
+  "description": "A high-fidelity 3D creative coding experience featuring procedurally generated jigsaw puzzles with interactive explosion physics and matte aesthetics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
